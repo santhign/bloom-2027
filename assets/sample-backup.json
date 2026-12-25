@@ -1,0 +1,226 @@
+{
+  "format": "bloom2027",
+  "version": 2,
+  "visions": {
+    "innovate": {
+      "title": "Innovate",
+      "description": "Turn creative ideas into useful technology."
+    },
+    "prosper": {
+      "title": "Prosper",
+      "description": "Build sustainable income and financial independence."
+    },
+    "grow": {
+      "title": "Grow",
+      "description": "Nurture fruits, vegetables and flowers."
+    },
+    "family": {
+      "title": "Family",
+      "description": "Make time for joyful moments together."
+    },
+    "health": {
+      "title": "Health",
+      "description": "Make time for rest, movement and inner peace."
+    },
+    "travel": {
+      "title": "Travel",
+      "description": "Discover places and enjoy meaningful experiences."
+    }
+  },
+  "goals": {
+    "innovate": [
+      {
+        "id": "demo-innovate-01",
+        "title": "Define an AI product concept",
+        "date": "2027-01-15",
+        "done": true
+      },
+      {
+        "id": "demo-innovate-02",
+        "title": "Build a working prototype",
+        "date": "",
+        "done": true
+      },
+      {
+        "id": "demo-innovate-03",
+        "title": "Demonstrate the prototype",
+        "date": "2027-03-15",
+        "done": true
+      }
+    ],
+    "prosper": [
+      {
+        "id": "demo-prosper-01",
+        "title": "Update consulting portfolio",
+        "date": "2027-01-15",
+        "done": true
+      },
+      {
+        "id": "demo-prosper-02",
+        "title": "Prepare a service offering",
+        "date": "",
+        "done": true
+      },
+      {
+        "id": "demo-prosper-03",
+        "title": "Complete a sample client project",
+        "date": "2027-03-15",
+        "done": true
+      },
+      {
+        "id": "demo-prosper-04",
+        "title": "Plan recurring product revenue",
+        "date": "",
+        "done": false
+      }
+    ],
+    "grow": [
+      {
+        "id": "demo-grow-01",
+        "title": "Prepare seasonal vegetable beds",
+        "date": "2027-01-15",
+        "done": true
+      },
+      {
+        "id": "demo-grow-02",
+        "title": "Plant fruit saplings",
+        "date": "",
+        "done": true
+      },
+      {
+        "id": "demo-grow-03",
+        "title": "Set up efficient drip irrigation",
+        "date": "2027-03-15",
+        "done": false
+      },
+      {
+        "id": "demo-grow-04",
+        "title": "Create a colourful flower corner",
+        "date": "",
+        "done": false
+      }
+    ],
+    "family": [
+      {
+        "id": "demo-family-01",
+        "title": "Organise a family garden afternoon",
+        "date": "2027-01-15",
+        "done": true
+      },
+      {
+        "id": "demo-family-02",
+        "title": "Create a family photo album",
+        "date": "",
+        "done": false
+      },
+      {
+        "id": "demo-family-03",
+        "title": "Plan a family celebration",
+        "date": "2027-03-15",
+        "done": false
+      },
+      {
+        "id": "demo-family-04",
+        "title": "Spend an unhurried weekend together",
+        "date": "",
+        "done": false
+      }
+    ],
+    "health": [
+      {
+        "id": "demo-health-01",
+        "title": "Plan a sustainable daily routine",
+        "date": "2027-01-15",
+        "done": false
+      },
+      {
+        "id": "demo-health-02",
+        "title": "Create a peaceful reading corner",
+        "date": "",
+        "done": false
+      },
+      {
+        "id": "demo-health-03",
+        "title": "Make space for regular relaxation",
+        "date": "2027-03-15",
+        "done": false
+      }
+    ],
+    "travel": [
+      {
+        "id": "demo-travel-01",
+        "title": "Create a travel wish list",
+        "date": "2027-01-15",
+        "done": false
+      },
+      {
+        "id": "demo-travel-02",
+        "title": "Plan a short nature getaway",
+        "date": "",
+        "done": false
+      }
+    ]
+  },
+  "reflections": {
+    "01": {
+      "achievements": "Fictional demo: Prepared garden beds and planned new goals.",
+      "gratitude": "A fresh beginning.",
+      "next": "Build a prototype."
+    },
+    "02": {
+      "achievements": "Fictional demo: Developed a working prototype.",
+      "gratitude": "The joy of learning.",
+      "next": "Prepare a demonstration."
+    },
+    "03": {
+      "achievements": "Fictional demo: Planted fruit saplings and demonstrated the prototype.",
+      "gratitude": "Small steps that add up.",
+      "next": "Plan efficient irrigation."
+    },
+    "04": {
+      "achievements": "Fictional demo: Reviewed business opportunities.",
+      "gratitude": "Creative energy.",
+      "next": "Create sustainable routines."
+    },
+    "05": {
+      "achievements": "Fictional demo: Harvested fresh vegetables.",
+      "gratitude": "Nature and patience.",
+      "next": "Nurture flowering plants."
+    },
+    "06": {
+      "achievements": "Fictional demo: Reviewed half-year progress.",
+      "gratitude": "Time with family.",
+      "next": "Balance work and rest."
+    },
+    "07": {
+      "achievements": "Fictional demo: Explored potential income streams.",
+      "gratitude": "Experience and independence.",
+      "next": "Develop useful products."
+    },
+    "08": {
+      "achievements": "Fictional demo: Enjoyed the garden in bloom.",
+      "gratitude": "Peaceful mornings.",
+      "next": "Continue caring for nature."
+    },
+    "09": {
+      "achievements": "Fictional demo: Recognised professional progress.",
+      "gratitude": "Resilience and determination.",
+      "next": "Build long-term security."
+    },
+    "10": {
+      "achievements": "Fictional demo: Made time for loved ones.",
+      "gratitude": "Shared moments.",
+      "next": "Plan new experiences."
+    },
+    "11": {
+      "achievements": "Fictional demo: Imagined a nature getaway.",
+      "gratitude": "Meaningful connections.",
+      "next": "Practice gratitude."
+    },
+    "12": {
+      "achievements": "Fictional demo: Reviewed a year of growth.",
+      "gratitude": "Lessons and possibilities.",
+      "next": "Plan a purposeful 2028."
+    }
+  }
+}

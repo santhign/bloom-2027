@@ -1,0 +1,18 @@
+const assert=require('node:assert/strict');
+const fs=require('node:fs');
+global.window={};
+const map=new Map();
+global.localStorage={getItem:k=>map.get(k)??null,setItem:(k,v)=>map.set(k,v),removeItem:k=>map.delete(k)};
+require('../js/storage.js');
+require('../js/garden.js');
+const s=window.BloomStorage,g=window.BloomGarden;
+const sample=JSON.parse(fs.readFileSync(require('node:path').join(__dirname,'../assets/sample-backup.json'),'utf8'));
+s.restore(sample);assert.deepEqual(s.snapshot(),sample);
+const values=Object.values(sample.goals).map(list=>({total:list.length,completed:list.filter(x=>x.done).length}));
+assert.deepEqual(g.metrics(values),{vision:42,milestone:45,total:20,done:9,full:1});
+assert.deepEqual(values.map(g.stage),['Full bloom','Budding','Budding','Sprouting','Seed','Seed']);
+assert.equal(Object.keys(sample.reflections).length,12);
+assert.equal(g.stage({total:0,completed:0}),'Plant a milestone');
+assert.deepEqual(g.metrics(Array.from({length:6},()=>({total:0,completed:0}))),{vision:0,milestone:0,total:0,done:0,full:0});
+assert.deepEqual(g.metrics([{total:1,completed:1}]),{vision:100,milestone:100,total:1,done:1,full:1});
+console.log('PASS: sample import round trip, all growth stages, empty and complete gardens, and progress metrics');
